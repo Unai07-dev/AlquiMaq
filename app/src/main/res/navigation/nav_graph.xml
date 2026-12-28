@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/loginFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.alquimaq.ui.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+    <fragment
+        android:id="@+id/finanzasFragment"
+        android:name="com.example.alquimaq.ui.FinanzasFragment"
+        android:label="finanzas"
+        tools:layout="@layout/fragment_finanzas" />
+    <fragment
+        android:id="@+id/inventarioFragment"
+        android:name="com.example.alquimaq.ui.InventarioFragment"
+        android:label="inventario"
+        tools:layout="@layout/fragment_inventario" />
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.alquimaq.ui.LoginFragment"
+        android:label="iniciar sesion"
+        tools:layout="@layout/fragment_login" />
+    <fragment
+        android:id="@+id/operacionesFragment"
+        android:name="com.example.alquimaq.ui.OperacionesFragment"
+        android:label="operaciones"
+        tools:layout="@layout/fragment_operaciones" />
+    <fragment
+        android:id="@+id/proyectosFragment"
+        android:name="com.example.alquimaq.ui.ProyectosFragment"
+        android:label="proyectos"
+        tools:layout="@layout/fragment_proyectos" />
+    <fragment
+        android:id="@+id/registroFragment"
+        android:name="com.example.alquimaq.ui.RegistroFragment"
+        android:label="registro"
+        tools:layout="@layout/fragment_registro" />
+    <fragment
+        android:id="@+id/ventasFragment"
+        android:name="com.example.alquimaq.ui.VentasFragment"
+        android:label="ventas"
+        tools:layout="@layout/fragment_ventas" />
+</navigation>

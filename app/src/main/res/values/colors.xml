@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="azul">#1E73BE</color>
+    <color name="amarillo">#FFC043</color>
+    <color name="texto">#12263A</color>
+    <color name="texto_secundario">#526579</color>
+</resources>
