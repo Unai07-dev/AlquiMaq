@@ -13,36 +13,36 @@
     <fragment
         android:id="@+id/finanzasFragment"
         android:name="com.example.alquimaq.ui.FinanzasFragment"
-        android:label="finanzas"
+        android:label="Finanzas"
         tools:layout="@layout/fragment_finanzas" />
     <fragment
         android:id="@+id/inventarioFragment"
         android:name="com.example.alquimaq.ui.InventarioFragment"
-        android:label="inventario"
+        android:label="Inventario"
         tools:layout="@layout/fragment_inventario" />
     <fragment
         android:id="@+id/loginFragment"
         android:name="com.example.alquimaq.ui.LoginFragment"
-        android:label="iniciar sesion"
+        android:label="Iniciar sesión"
         tools:layout="@layout/fragment_login" />
     <fragment
         android:id="@+id/operacionesFragment"
         android:name="com.example.alquimaq.ui.OperacionesFragment"
-        android:label="operaciones"
+        android:label="Operaciones"
         tools:layout="@layout/fragment_operaciones" />
     <fragment
         android:id="@+id/proyectosFragment"
         android:name="com.example.alquimaq.ui.ProyectosFragment"
-        android:label="proyectos"
+        android:label="Proyectos"
         tools:layout="@layout/fragment_proyectos" />
     <fragment
         android:id="@+id/registroFragment"
         android:name="com.example.alquimaq.ui.RegistroFragment"
-        android:label="registro"
+        android:label="Registro"
         tools:layout="@layout/fragment_registro" />
     <fragment
         android:id="@+id/ventasFragment"
         android:name="com.example.alquimaq.ui.VentasFragment"
-        android:label="ventas"
+        android:label="Ventas"
         tools:layout="@layout/fragment_ventas" />
 </navigation>

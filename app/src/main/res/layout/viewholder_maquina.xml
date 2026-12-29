@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <ImageView
+        android:id="@+id/ivMaquina"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:contentDescription="@string/foto_maquina"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/miniexcavadora" />
+
+    <TextView
+        android:id="@+id/tvNombreMaquina"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/texto"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/ivMaquina"
+        app:layout_constraintTop_toTopOf="@id/ivMaquina"
+        tools:text="Miniexcavadora 1,8 t" />
+
+    <TextView
+        android:id="@+id/tvReferencia"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintBottom_toBottomOf="@id/ivMaquina"
+        app:layout_constraintStart_toStartOf="@id/tvNombreMaquina"
+        tools:text="MX-014" />
+
+    <TextView
+        android:id="@+id/tvEstado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/azul"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@id/tvReferencia"
+        app:layout_constraintEnd_toEndOf="parent"
+        tools:text="Disponible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

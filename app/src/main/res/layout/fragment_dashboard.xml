@@ -1,14 +1,278 @@
 <?xml version="1.0" encoding="utf-8"?>
-<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp"
     tools:context=".ui.DashboardFragment">
 
-    <!-- TODO: Update blank fragment layout -->
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:text="@string/hello_blank_fragment" />
 
-</FrameLayout>
+    <TextView
+        android:id="@+id/tvDisponibles"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="12"
+        android:textColor="@color/texto"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvAlquiladas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTextoDisponibles"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/maquinas_disponibles"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintStart_toStartOf="@id/tvDisponibles"
+        app:layout_constraintTop_toBottomOf="@id/tvDisponibles" />
+
+    <TextView
+        android:id="@+id/tvAlquiladas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="18"
+        android:textColor="@color/texto"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvDisponibles"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvTextoAlquiladas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/maquinas_alquiladas"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintStart_toStartOf="@id/tvAlquiladas"
+        app:layout_constraintTop_toBottomOf="@id/tvAlquiladas" />
+
+    <TextView
+        android:id="@+id/tvEntregas"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="2"
+        android:textColor="@color/texto"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/tvIngresos"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTextoDisponibles" />
+
+    <TextView
+        android:id="@+id/tvTextoEntregas"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/entregas_hoy"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintStart_toStartOf="@id/tvEntregas"
+        app:layout_constraintTop_toBottomOf="@id/tvEntregas" />
+
+    <TextView
+        android:id="@+id/tvIngresos"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="18.400 €"
+        android:textColor="@color/texto"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tvEntregas"
+        app:layout_constraintTop_toBottomOf="@id/tvTextoDisponibles" />
+
+    <TextView
+        android:id="@+id/tvTextoIngresos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/ingresos_mes"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintStart_toStartOf="@id/tvIngresos"
+        app:layout_constraintTop_toBottomOf="@id/tvIngresos" />
+
+
+    <TextView
+        android:id="@+id/tvTituloAccesos"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/accesos_rapidos"
+        android:textColor="@color/texto"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTextoEntregas" />
+
+    <Button
+        android:id="@+id/btnInventario"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="8dp"
+        android:backgroundTint="@color/azul_claro"
+        android:drawableTop="@drawable/ic_inventario"
+        android:drawableTint="@color/azul"
+        android:padding="8dp"
+        android:text="@string/inventario"
+        android:textColor="@color/texto"
+        app:cornerRadius="8dp"
+        app:layout_constraintEnd_toStartOf="@id/btnFinanzas"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloAccesos" />
+
+    <Button
+        android:id="@+id/btnFinanzas"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="8dp"
+        android:backgroundTint="@color/azul_claro"
+        android:drawableTop="@drawable/ic_finanzas"
+        android:drawableTint="@color/azul"
+        android:padding="8dp"
+        android:text="@string/finanzas"
+        android:textColor="@color/texto"
+        app:cornerRadius="8dp"
+        app:layout_constraintEnd_toStartOf="@id/btnProyectos"
+        app:layout_constraintStart_toEndOf="@id/btnInventario"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloAccesos" />
+
+    <Button
+        android:id="@+id/btnProyectos"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:backgroundTint="@color/azul_claro"
+        android:drawableTop="@drawable/ic_proyectos"
+        android:drawableTint="@color/azul"
+        android:padding="8dp"
+        android:text="@string/proyectos"
+        android:textColor="@color/texto"
+        app:cornerRadius="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btnFinanzas"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloAccesos" />
+
+    <Button
+        android:id="@+id/btnVentas"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_marginEnd="8dp"
+        android:backgroundTint="@color/azul_claro"
+        android:drawableTop="@drawable/ic_ventas"
+        android:drawableTint="@color/azul"
+        android:padding="8dp"
+        android:text="@string/ventas"
+        android:textColor="@color/texto"
+        app:cornerRadius="8dp"
+        app:layout_constraintEnd_toStartOf="@id/btnOperaciones"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnInventario" />
+
+    <Button
+        android:id="@+id/btnOperaciones"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:backgroundTint="@color/azul_claro"
+        android:drawableTop="@drawable/ic_operaciones"
+        android:drawableTint="@color/azul"
+        android:padding="8dp"
+        android:text="@string/operaciones"
+        android:textColor="@color/texto"
+        app:cornerRadius="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/btnVentas"
+        app:layout_constraintTop_toBottomOf="@id/btnInventario" />
+
+
+    <TextView
+        android:id="@+id/tvTituloActividad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/actividad_reciente"
+        android:textColor="@color/texto"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnVentas" />
+
+    <TextView
+        android:id="@+id/tvActividad1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Entrega de MX-018"
+        android:textColor="@color/texto"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloActividad" />
+
+    <TextView
+        android:id="@+id/tvDetalle1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reforma Calle Mayor"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvActividad1" />
+
+    <TextView
+        android:id="@+id/tvActividad2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Factura F-0126 cobrada"
+        android:textColor="@color/texto"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvDetalle1" />
+
+    <TextView
+        android:id="@+id/tvDetalle2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Construcciones Norte"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvActividad2" />
+
+    <TextView
+        android:id="@+id/tvActividad3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="CO-021 pasa al taller"
+        android:textColor="@color/texto"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvDetalle2" />
+
+    <TextView
+        android:id="@+id/tvDetalle3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Prueba de presión"
+        android:textColor="@color/texto_secundario"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvActividad3" />
+
+
+    <TextView
+        android:id="@+id/tvTelefono"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:drawableLeft="@drawable/ic_telefono"
+        android:drawablePadding="12dp"
+        android:drawableTint="@color/azul"
+        android:gravity="center_vertical"
+        android:text="@string/telefono"
+        android:textColor="@color/texto"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

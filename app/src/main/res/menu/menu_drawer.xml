@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Cada id es la misma que la del fragment en nav_graph -->
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/dashboardFragment"
+            android:icon="@drawable/ic_dashboard"
+            android:title="@string/dashboard" />
+        <item
+            android:id="@+id/inventarioFragment"
+            android:icon="@drawable/ic_inventario"
+            android:title="@string/inventario" />
+        <item
+            android:id="@+id/finanzasFragment"
+            android:icon="@drawable/ic_finanzas"
+            android:title="@string/finanzas" />
+        <item
+            android:id="@+id/proyectosFragment"
+            android:icon="@drawable/ic_proyectos"
+            android:title="@string/proyectos" />
+        <item
+            android:id="@+id/ventasFragment"
+            android:icon="@drawable/ic_ventas"
+            android:title="@string/ventas" />
+        <item
+            android:id="@+id/operacionesFragment"
+            android:icon="@drawable/ic_operaciones"
+            android:title="@string/operaciones" />
+    </group>
+</menu>

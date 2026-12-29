@@ -6,4 +6,7 @@
     <color name="amarillo">#FFC043</color>
     <color name="texto">#12263A</color>
     <color name="texto_secundario">#526579</color>
+    <color name="azul_claro">#E6F0F9</color>
+    <color name="fondo">#F3F6F9</color>
+    <color name="azul_oscuro">#0F2F4F</color>
 </resources>
