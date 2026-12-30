@@ -32,4 +32,16 @@
     <string name="hint_buscar">Buscar por nombre o referencia</string>
     <string name="anadir_maquina">Añadir máquina</string>
     <string name="foto_maquina">Foto de la máquina</string>
+    <string name="ingresos">Ingresos</string>
+    <string name="gastos">Gastos</string>
+    <string name="balance">Balance</string>
+    <string name="facturas">Facturas</string>
+    <string name="pendientes">Pendientes</string>
+    <string name="nueva_factura">Nueva factura</string>
+    <string name="activos">Activos</string>
+    <string name="finalizados">Finalizados</string>
+    <string name="cliente">Cliente</string>
+    <string name="fechas">Fechas</string>
+    <string name="maquina">Máquina</string>
+    <string name="nuevo_proyecto">Nuevo proyecto</string>
 </resources>
